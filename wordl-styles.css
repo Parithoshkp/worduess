@@ -32,6 +32,26 @@ body {
   animation: flash-red 0.6s ease forwards;
 }
 
+.correct-guess > div {
+  background-color: rgb(17, 186, 17);
+  color: white;
+}
+
+.green {
+  background-color: rgb(17, 186, 17);
+  color: white;
+}
+
+.yellow {
+  background-color: orange;
+  color: white;
+}
+
+.grey {
+  background-color: rgb(40, 39, 39);
+  color: white;
+}
+
 .loading > div {
   animation: pulse 0.8s ease-in-out infinite;
   border: 2px solid orange;
