@@ -193,7 +193,6 @@ async function checkValidWord(wordObject) {
 
 async function init() {
   await getWord();
-  console.log(answer);
 }
 
 init();
